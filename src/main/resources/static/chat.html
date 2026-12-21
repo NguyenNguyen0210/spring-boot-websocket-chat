@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LiveChat — Phòng hỗ trợ trực tuyến</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="chat-page">
+    <div class="chat-shell">
+        <!-- Header cửa sổ chat -->
+        <header class="chat-header">
+            <div class="header-left">
+                <a href="index.html" class="back-btn" id="back-btn" aria-label="Quay lại trang chọn vai trò" title="Quay lại">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m12 19-7-7 7-7"/>
+                        <path d="M19 12H5"/>
+                    </svg>
+                </a>
+
+                <div class="peer-avatar" id="peer-avatar" aria-hidden="true">
+                    <!-- Icon được cập nhật theo vai trò trong chat.js -->
+                </div>
+
+                <div class="peer-meta">
+                    <h1 class="peer-name" id="peer-name">Nhân viên hỗ trợ</h1>
+                    <div class="connection-status" id="connection-status" data-state="connecting">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <span class="status-text" id="status-text">Đang kết nối...</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="header-right">
+                <span class="role-badge" id="role-badge">Khách hàng</span>
+            </div>
+        </header>
+
+        <!-- Khu vực hiển thị tin nhắn -->
+        <main class="chat-messages" id="chat-messages" aria-live="polite">
+            <!-- Màn hình chào mừng khi chưa có tin nhắn -->
+            <div class="welcome-state" id="welcome-state">
+                <div class="welcome-icon" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                         fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>
+                        <path d="M8 12h.01"/>
+                        <path d="M12 12h.01"/>
+                        <path d="M16 12h.01"/>
+                    </svg>
+                </div>
+                <h2 id="welcome-title">Chào mừng bạn đến với LiveChat</h2>
+                <p id="welcome-desc">Hãy gửi tin nhắn bên dưới để bắt đầu cuộc trò chuyện hỗ trợ trực tuyến.</p>
+            </div>
+        </main>
+
+        <!-- Thanh nhập tin nhắn -->
+        <footer class="chat-footer">
+            <form class="chat-form" id="chat-form" autocomplete="off">
+                <input
+                    type="text"
+                    id="message-input"
+                    class="message-input"
+                    placeholder="Nhập tin nhắn..."
+                    aria-label="Nhập tin nhắn"
+                    maxlength="1000"
+                    autofocus
+                >
+                <button type="submit" id="send-btn" class="send-btn" aria-label="Gửi tin nhắn" disabled>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/>
+                        <path d="m21.854 2.147-10.94 10.939"/>
+                    </svg>
+                </button>
+            </form>
+        </footer>
+    </div>
+
+    <!-- Thư viện STOMP Client (kết nối WebSocket chuẩn) -->
+    <script src="https://cdn.jsdelivr.net/npm/@stomp/stompjs@7.0.0/bundles/stomp.umd.min.js"></script>
+    <script src="js/chat.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LiveChat — Hỗ trợ khách hàng trực tuyến</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="landing-page">
+    <main class="landing-container">
+        <div class="brand-header">
+            <div class="brand-logo" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>
+                    <path d="M8 12h.01"/>
+                    <path d="M12 12h.01"/>
+                    <path d="M16 12h.01"/>
+                </svg>
+            </div>
+            <span class="brand-name">LiveChat</span>
+        </div>
+
+        <header class="landing-intro">
+            <h1>Hỗ trợ khách hàng trực tuyến</h1>
+            <p>Chọn vai trò của bạn để kết nối vào phòng chat thời gian thực qua WebSocket và STOMP.</p>
+        </header>
+
+        <section class="role-grid" aria-label="Lựa chọn vai trò">
+            <a href="chat.html?role=customer" class="role-card" id="role-customer">
+                <div class="role-icon role-icon-customer" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/>
+                        <circle cx="12" cy="7" r="4"/>
+                    </svg>
+                </div>
+                <div class="role-content">
+                    <h2>Tôi là khách hàng</h2>
+                    <p>Gửi câu hỏi, yêu cầu hỗ trợ và nhận phản hồi ngay lập tức từ nhân viên.</p>
+                </div>
+                <div class="role-arrow" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12h14"/>
+                        <path d="m12 5 7 7-7 7"/>
+                    </svg>
+                </div>
+            </a>
+
+            <a href="chat.html?role=agent" class="role-card" id="role-agent">
+                <div class="role-icon role-icon-agent" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/>
+                        <path d="M21 16v2a4 4 0 0 1-4 4h-5"/>
+                    </svg>
+                </div>
+                <div class="role-content">
+                    <h2>Tôi là nhân viên hỗ trợ</h2>
+                    <p>Tiếp nhận thắc mắc và giải đáp trực tiếp cho khách hàng theo thời gian thực.</p>
+                </div>
+                <div class="role-arrow" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12h14"/>
+                        <path d="m12 5 7 7-7 7"/>
+                    </svg>
+                </div>
+            </a>
+        </section>
+
+        <footer class="landing-note">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M12 16v-4"/>
+                <path d="M12 8h.01"/>
+            </svg>
+            <span>Mở hai tab trình duyệt với hai vai trò khác nhau để kiểm thử trao đổi trực tiếp.</span>
+        </footer>
+    </main>
+</body>
+</html>
